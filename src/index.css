@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #ff4d00;
+}
+
+body {
+  background-color: #050505;
+  color: white;
+}
